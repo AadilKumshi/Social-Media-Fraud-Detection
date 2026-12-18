@@ -106,12 +106,12 @@ All iterations were evaluated on the exact same `StratifiedKFold(n_splits=5, shu
 
 ## Final Models
 
-* **Primary Production Model (`ensemble_v4`):** Soft-voting `VotingClassifier` combining `XGBClassifier` (`0.4`), `LGBMClassifier` (`0.3`), and `CatBoostClassifier` (`0.3`) on `num_features_v3` + `all-MiniLM-L6-v2` embeddings (`PCA(12)` fit inside each CV fold).
-  * **Mean PR AUC:** `0.8397` (folds: `0.804` – `0.917`)
-  * **Recommended Threshold (`0.20`):** `0.9118` Recall | `0.5054` Precision | `0.7855` F2-Score
-* **Lightweight Runner-Up (`xgb_v4`):** Regularized `XGBClassifier` on the exact same feature pipeline.
+* **Primary Production Model (ensemble_v4):** Soft-voting VotingClassifier combining XGBClassifier (0.4), LGBMClassifier (0.3), and CatBoostClassifier (0.3) on num_features_v3 + all-MiniLM-L6-v2 embeddings (PCA(12) fit inside each CV fold).
+  * **Mean PR AUC:** `0.8397` (folds: 0.804 – 0.917)
+  * **Recommended Threshold (0.20):** `0.9118` Recall | `0.5054` Precision | `0.7855` F2-Score
+* **Lightweight Runner-Up (xgb_v4):** Regularized XGBClassifier on the exact same feature pipeline.
   * **Mean PR AUC:** `0.8377`
-  * **Peak F2 (`threshold = 0.40`):** `0.8480` Recall | `0.6179` Precision | `0.7892` F2-Score
+  * **Peak F2 (threshold = 0.40):** `0.8480` Recall | `0.6179` Precision | `0.7892` F2-Score
 
 
 
